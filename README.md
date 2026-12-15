@@ -1,0 +1,1 @@
+This project uses computer vision and OCR to digitize physical books. It detects and scans pages using a camera, while also tracking finger movements to identify sentences the reader wants to highlight. The scanned pages and selected highlights are then saved in a PDF, making it easier to revisit favorite passages from fictional books.
